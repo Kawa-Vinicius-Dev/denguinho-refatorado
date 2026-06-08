@@ -7,7 +7,7 @@ export default function TelaLogin({ onLogin, darkMode, toggleDark }) {
           DENGUINHO<span className="text-rose-500">.</span>
         </h1>
         <p className="text-slate-400 text-[9px] font-black uppercase tracking-[0.4em] mb-16 opacity-60">
-          Privativo & Exclusivo
+          Privado & Exclusivo
         </p>
 
         <div className="w-full space-y-4">
